@@ -1,0 +1,35 @@
+table{
+    height: 100vh;
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+h1{
+    color: blue;
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: underline;
+    text-shadow: 2px 3px 6px green;
+    text-align: center;
+}
+
+tr{
+   color: black;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   font-size: 25px;
+
+}
+button{
+    background-color: red;
+    height: 30px;
+    width: 120px;
+    border-color: black;
+    margin-top: 20px;
+    margin-left: 45%;
+}
+thead{
+    color: green;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 30px;
+}

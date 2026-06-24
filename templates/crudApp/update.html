@@ -1,0 +1,14 @@
+<html>
+{% extends 'crudApp/base.html' %}
+    {% block content%}
+    <h1>Add New Student Information</h1>
+    <form action="" method="post">
+       Student No:<input type="text" name="SNo" value="{{st.SNo}}"><br><br>
+       Student Name:<input type="text" name="SName" value="{{st.SName}}"><br><br>
+       Student Class:<input type="text" name="SClass" value="{{st.SClass}}"><br><br>
+       Student Address:<input type="text" name="SAddress" value="{{st.SAddress}}"><br><br>
+       {% csrf_token %}
+    <input type="submit" value="Update">
+    </form>
+    {% endblock %}
+</html>  
